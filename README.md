@@ -58,12 +58,13 @@
 
 #
 
-<h3 align="center">✨ Github Status ✨</h3>
+<h3 align="center">✨ GITHUB ✨</h3>
 <div align="center">
-  
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ljjun8453&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ljjun8453&layout=compact)
+  <h5 align="center">🔭 Github-Statistics 🔭</h5>
+  <img src="https://github-readme-stats-ml8h.vercel.app/api?username=ljjun8453&show_icons=true&theme=highcontrast">
+  <br>
+  <h5 align="center">🔭 Top-Languages 🔭</h5>
+  <img src="https://github-readme-stats-ml8h.vercel.app/api/top-langs/?username=ljjun8453&layout=compact">
 </div>
 
 #
